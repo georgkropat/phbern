@@ -1,0 +1,19 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Seite-1" id="oqD6DTN_RebeJ50L_W3y">
+    <mxGraphModel dx="1414" dy="769" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3IpHJsCameSzNzHF4RiF-3" edge="1" parent="1" source="3IpHJsCameSzNzHF4RiF-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3IpHJsCameSzNzHF4RiF-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3IpHJsCameSzNzHF4RiF-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="BNE Kompetenzen" vertex="1">
+          <mxGeometry height="60" width="120" x="390" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="3IpHJsCameSzNzHF4RiF-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="590" y="370" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
