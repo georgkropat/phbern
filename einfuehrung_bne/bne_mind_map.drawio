@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Seite-1" id="oqD6DTN_RebeJ50L_W3y">
-    <mxGraphModel dx="2049" dy="1114" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1800" math="0" shadow="0">
+    <mxGraphModel dx="1003" dy="588" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1800" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -82,8 +82,17 @@
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#d5e8d4;strokeColor=#82b366;roundedPerimeter=1;" value="Vertiefte Gesellschaftsreife fördern" vertex="1">
           <mxGeometry height="60" width="120" x="1860" y="1315" as="geometry" />
         </mxCell>
+        <mxCell id="ZLE6M0wsd0acqo4ZYfSz-94" edge="1" parent="1" source="ZLE6M0wsd0acqo4ZYfSz-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZLE6M0wsd0acqo4ZYfSz-93" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZLE6M0wsd0acqo4ZYfSz-96" edge="1" parent="1" source="ZLE6M0wsd0acqo4ZYfSz-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZLE6M0wsd0acqo4ZYfSz-95" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZLE6M0wsd0acqo4ZYfSz-98" edge="1" parent="1" source="ZLE6M0wsd0acqo4ZYfSz-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZLE6M0wsd0acqo4ZYfSz-97" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#dae8fc;strokeColor=#6c8ebf;roundedPerimeter=1;" value="Interdisziplinarität" vertex="1">
-          <mxGeometry height="60" width="120" x="420" y="1440" as="geometry" />
+          <mxGeometry height="60" width="120" x="710" y="1550" as="geometry" />
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-65" edge="1" parent="1" source="ZLE6M0wsd0acqo4ZYfSz-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;sketch=1;curveFitting=1;jiggle=2;" target="ZLE6M0wsd0acqo4ZYfSz-13">
           <mxGeometry relative="1" as="geometry" />
@@ -222,7 +231,7 @@
           <mxGeometry height="20" width="110" x="225" y="1640" as="geometry" />
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-89" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;sketch=1;curveFitting=1;jiggle=2;roundedPerimeter=1;" value="Vernetztes Denken" vertex="1">
-          <mxGeometry height="20" width="110" x="515" y="1475" as="geometry" />
+          <mxGeometry height="20" width="110" x="780" y="1590" as="geometry" />
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-84" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;sketch=1;curveFitting=1;jiggle=2;roundedPerimeter=1;" value="Selbsterfahrungskompetenz" vertex="1">
           <mxGeometry height="20" width="160" x="320" y="560" as="geometry" />
@@ -232,6 +241,15 @@
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-91" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;sketch=1;curveFitting=1;jiggle=2;roundedPerimeter=1;" value="Strategische Kompetenz" vertex="1">
           <mxGeometry height="30" width="80" x="1065" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="ZLE6M0wsd0acqo4ZYfSz-93" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#dae8fc;strokeColor=#6c8ebf;roundedPerimeter=1;" value="Philosophie" vertex="1">
+          <mxGeometry height="60" width="120" x="985" y="1550" as="geometry" />
+        </mxCell>
+        <mxCell id="ZLE6M0wsd0acqo4ZYfSz-95" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;rounded=1;sketch=1;curveFitting=1;jiggle=2;roundedPerimeter=1;" value="Deutsch: Journalismus &amp;amp; Disinformation" vertex="1">
+          <mxGeometry height="60" width="120" x="550" y="1480" as="geometry" />
+        </mxCell>
+        <mxCell id="ZLE6M0wsd0acqo4ZYfSz-97" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;rounded=1;sketch=1;curveFitting=1;jiggle=2;roundedPerimeter=1;" value="Geographie" vertex="1">
+          <mxGeometry height="60" width="120" x="540" y="1680" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
