@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Seite-1" id="oqD6DTN_RebeJ50L_W3y">
-    <mxGraphModel dx="1704" dy="972" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1800" math="0" shadow="0">
+    <mxGraphModel dx="2049" dy="1170" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1800" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -290,7 +290,7 @@
           <mxGeometry height="60" width="120" x="30" y="115" as="geometry" />
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-97" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;rounded=1;sketch=1;curveFitting=1;jiggle=2;roundedPerimeter=1;shape=swimlane;fontStyle=1;startSize=23;swimlaneCorners=1;" value="Geographie" vertex="1">
-          <mxGeometry height="310" width="340" x="730" y="2307.5" as="geometry" />
+          <mxGeometry height="310" width="323" x="730" y="2307.5" as="geometry" />
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-105" parent="ZLE6M0wsd0acqo4ZYfSz-97" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Geographische Perspektive" vertex="1">
           <mxGeometry height="30" width="135" x="10" y="50" as="geometry" />
@@ -302,13 +302,25 @@
           <mxGeometry height="30" width="135" x="10" y="102.5" as="geometry" />
         </mxCell>
         <mxCell id="mH2vZJjrnztBIWk9FATp-47" parent="ZLE6M0wsd0acqo4ZYfSz-97" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Siedlungsräume im Wandel" vertex="1">
-          <mxGeometry height="30" width="135" x="20" y="172.5" as="geometry" />
+          <mxGeometry height="30" width="135" x="10" y="152.5" as="geometry" />
         </mxCell>
         <mxCell id="mH2vZJjrnztBIWk9FATp-48" parent="ZLE6M0wsd0acqo4ZYfSz-97" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Disparitäten und Entwicklung" vertex="1">
-          <mxGeometry height="30" width="135" x="50" y="242.5" as="geometry" />
+          <mxGeometry height="30" width="135" x="10" y="222.5" as="geometry" />
         </mxCell>
         <mxCell id="mH2vZJjrnztBIWk9FATp-49" parent="ZLE6M0wsd0acqo4ZYfSz-97" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Geopolitische Spannungsräume" vertex="1">
           <mxGeometry height="30" width="135" x="155" y="112.5" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-50" parent="ZLE6M0wsd0acqo4ZYfSz-97" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#f8cecc;strokeColor=#b85450;" value="Vernetztes Denken" vertex="1">
+          <mxGeometry height="20" width="110" x="160" y="152.5" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-51" parent="ZLE6M0wsd0acqo4ZYfSz-97" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#f8cecc;strokeColor=#b85450;" value="Vorrausschauendes Denken" vertex="1">
+          <mxGeometry height="30" width="120" x="150" y="182.5" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-52" parent="ZLE6M0wsd0acqo4ZYfSz-97" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#f8cecc;strokeColor=#b85450;" value="Strategische Kompetenz" vertex="1">
+          <mxGeometry height="30" width="80" x="160" y="222.5" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-53" parent="ZLE6M0wsd0acqo4ZYfSz-97" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#f8cecc;strokeColor=#b85450;" value="Integrierte Problemlösekompeten" vertex="1">
+          <mxGeometry height="40" width="135" x="120" y="262.5" as="geometry" />
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-103" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;rounded=1;sketch=1;curveFitting=1;jiggle=2;roundedPerimeter=1;shape=swimlane;fontStyle=1;startSize=23;swimlaneCorners=1;" value="Biologie" vertex="1">
           <mxGeometry height="185" width="345.5" x="1174.5" y="2242.5" as="geometry" />
@@ -380,7 +392,28 @@
           <mxGeometry height="30" width="120" x="33" y="180" as="geometry" />
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-108" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;rounded=1;sketch=1;curveFitting=1;jiggle=2;roundedPerimeter=1;shape=swimlane;fontStyle=1;startSize=23;swimlaneCorners=1;" value="Englisch" vertex="1">
-          <mxGeometry height="120" width="210" x="540" y="2060" as="geometry" />
+          <mxGeometry height="250" width="432.5" x="297.5" y="1980" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-55" parent="ZLE6M0wsd0acqo4ZYfSz-108" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Kommunikation" vertex="1">
+          <mxGeometry height="30" width="135" x="22.5" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-56" parent="ZLE6M0wsd0acqo4ZYfSz-108" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Literatur" vertex="1">
+          <mxGeometry height="30" width="135" x="42.5" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-57" parent="ZLE6M0wsd0acqo4ZYfSz-108" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Kulturen und Gesellschaften" vertex="1">
+          <mxGeometry height="30" width="135" x="32.5" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-58" parent="ZLE6M0wsd0acqo4ZYfSz-108" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#f8cecc;strokeColor=#b85450;" value="Vernetztes Denken" vertex="1">
+          <mxGeometry height="20" width="110" x="182.5" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-59" parent="ZLE6M0wsd0acqo4ZYfSz-108" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#f8cecc;strokeColor=#b85450;" value="Vorrausschauendes Denken" vertex="1">
+          <mxGeometry height="30" width="120" x="192.5" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-60" parent="ZLE6M0wsd0acqo4ZYfSz-108" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#f8cecc;strokeColor=#b85450;" value="Normative Kompetenz" vertex="1">
+          <mxGeometry height="30" width="80" x="182.5" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-61" parent="ZLE6M0wsd0acqo4ZYfSz-108" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#f8cecc;strokeColor=#b85450;" value="Kollaborationskompetenz" vertex="1">
+          <mxGeometry height="20" width="150" x="141.25" y="220" as="geometry" />
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-110" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#d5e8d4;strokeColor=#82b366;roundedPerimeter=1;" value="Lerntransfer" vertex="1">
           <mxGeometry height="60" width="120" x="2330" y="1455" as="geometry" />
