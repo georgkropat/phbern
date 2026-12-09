@@ -1,0 +1,481 @@
+<mxfile host="app.diagrams.net" compressed="false" pages="2">
+  <diagram name="01 Zwei Schwerpunkte – eine Story" id="page-1">
+    <mxGraphModel dx="2946" dy="1602" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2596" pageHeight="1460" background="#F8FAFC" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e1-17" edge="1" parent="1" source="p1-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#137F7B;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.2;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="p1-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-18" edge="1" parent="1" source="p1-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#355BB5;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.8;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="p1-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-71" edge="1" parent="1" source="p1-72" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#355BB5;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="p1-61" value="">
+          <mxGeometry relative="1" x="-0.1414" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-72" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=#F8FAFC;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#355BB5;fontStyle=0;spacing=0;" value="Evidenzprüfung hinterfragt und verbessert das Systemverständnis" vertex="1">
+          <mxGeometry height="44" width="620" x="1050" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-77" edge="1" parent="1" source="p1-61" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#137F7B;strokeWidth=2;endArrow=none;endFill=0;endSize=7;dashed=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="p1-78">
+          <mxGeometry relative="1" x="0.2703" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-78" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=#F8FAFC;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#137F7B;fontStyle=0;spacing=0;" value="Zusammenhänge erklären" vertex="1">
+          <mxGeometry height="45" width="285" x="695" y="951" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-79" edge="1" parent="1" source="p1-63" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#355BB5;strokeWidth=2;endArrow=none;endFill=0;endSize=7;dashed=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="p1-80">
+          <mxGeometry relative="1" x="-0.2082" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-80" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=#F8FAFC;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#355BB5;fontStyle=0;spacing=0;" value="Aussagekraft beurteilen" vertex="1">
+          <mxGeometry height="45" width="280" x="1730" y="951" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-89" edge="1" parent="1" source="p1-81" style="edgeStyle=none;rounded=1;html=0;strokeColor=#A1681A;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="p1-73">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-90" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=#F8FAFC;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#A1681A;fontStyle=0;spacing=0;" value="abwägen" vertex="1">
+          <mxGeometry height="29" width="108" x="770" y="1098" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-91" edge="1" parent="1" source="p1-85" style="edgeStyle=none;rounded=1;html=0;strokeColor=#A1681A;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="p1-73">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-92" parent="1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=#F8FAFC;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#A1681A;fontStyle=0;spacing=0;" value="ermöglichen" vertex="1">
+          <mxGeometry height="29" width="112" x="1780" y="1098" as="geometry" />
+        </mxCell>
+        <mxCell id="gYYS9PNmKFa6L0eRRsQB-1" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="605" width="780" x="1580" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-12" parent="gYYS9PNmKFa6L0eRRsQB-1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EEF2FC;strokeColor=#EEF2FC;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="605" width="780" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-13" parent="gYYS9PNmKFa6L0eRRsQB-1" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23355BB5%22%20color%3D%22%23355BB5%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2221%22%20cy%3D%2221%22%20r%3D%2214%22%2F%3E%3Cpath%20d%3D%22m31%2031%2012%2012M13%2022l5%205%2011-12%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="28" y="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-14" parent="gYYS9PNmKFa6L0eRRsQB-1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=26;fontColor=#355BB5;fontStyle=1;spacing=0;" value="02" vertex="1">
+          <mxGeometry height="40" width="66" x="684" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-15" parent="gYYS9PNmKFa6L0eRRsQB-1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=25;fontColor=#355BB5;fontStyle=1;spacing=0;" value="Wissenschaftliche Befunde einordnen" vertex="1">
+          <mxGeometry height="46" width="625" x="92" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-16" parent="gYYS9PNmKFa6L0eRRsQB-1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#183247;fontStyle=0;spacing=0;" value="Wie entstehen wissenschaftliche Aussagen –&#xa;und wie belastbar sind sie?" vertex="1">
+          <mxGeometry height="62" width="716" x="32" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-22" parent="gYYS9PNmKFa6L0eRRsQB-1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#C6D3F0;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="100" width="700" x="40" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-23" parent="gYYS9PNmKFa6L0eRRsQB-1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontColor=#355BB5;fontStyle=1;spacing=0;" value="PHYSIK ALS AUSGANGSPUNKT" vertex="1">
+          <mxGeometry height="25" width="660" x="60" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-24" parent="gYYS9PNmKFa6L0eRRsQB-1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=21;fontColor=#183247;fontStyle=0;spacing=0;" value="Messungen · Modelle · Unsicherheit&#xa;Aussagekraft und Grenzen von Befunden prüfen" vertex="1">
+          <mxGeometry height="52" width="660" x="60" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-37" parent="gYYS9PNmKFa6L0eRRsQB-1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#C6D3F0;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="155" width="220" x="40" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-38" parent="gYYS9PNmKFa6L0eRRsQB-1" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23355BB5%22%20color%3D%22%23355BB5%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%208h12v12H8zM29%208h12v12H29zM18%2031h12v12H18zM14%2020v6h21v-6M24%2026v5%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="31" width="31" x="55" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-39" parent="gYYS9PNmKFa6L0eRRsQB-1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#355BB5;fontStyle=1;spacing=0;" value="Philosophie" vertex="1">
+          <mxGeometry height="47" width="154" x="96" y="373" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-40" parent="gYYS9PNmKFa6L0eRRsQB-1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#183247;fontStyle=0;spacing=0;" value="Modellannahmen&#xa;Erkenntnisgrenzen&#xa;Befund und Wert" vertex="1">
+          <mxGeometry height="69" width="188" x="56" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-41" parent="gYYS9PNmKFa6L0eRRsQB-1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#C6D3F0;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="155" width="220" x="280" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-42" parent="gYYS9PNmKFa6L0eRRsQB-1" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23355BB5%22%20color%3D%22%23355BB5%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M7%205v36h36M12%2033l9-12%208%205%2012-17%22%2F%3E%3Ccircle%20cx%3D%2221%22%20cy%3D%2221%22%20r%3D%222%22%2F%3E%3Ccircle%20cx%3D%2229%22%20cy%3D%2226%22%20r%3D%222%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="31" width="31" x="295" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-43" parent="gYYS9PNmKFa6L0eRRsQB-1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#355BB5;fontStyle=1;spacing=0;" value="Mathematik /&#xa;Informatik" vertex="1">
+          <mxGeometry height="47" width="154" x="336" y="373" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-44" parent="gYYS9PNmKFa6L0eRRsQB-1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#183247;fontStyle=0;spacing=0;" value="Daten und Statistik&#xa;Simulationen&#xa;Sensitivität" vertex="1">
+          <mxGeometry height="69" width="188" x="296" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-45" parent="gYYS9PNmKFa6L0eRRsQB-1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#C6D3F0;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="155" width="220" x="520" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-46" parent="gYYS9PNmKFa6L0eRRsQB-1" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23355BB5%22%20color%3D%22%23355BB5%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M24%2012C17%207%2011%207%205%209v31c7-3%2013-2%2019%202%206-4%2012-5%2019-2V9c-6-2-12-2-19%203v30M10%2016l9%202M10%2023l9%202M29%2018l9-2M29%2025l9-2%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="31" width="31" x="535" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-47" parent="gYYS9PNmKFa6L0eRRsQB-1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#355BB5;fontStyle=1;spacing=0;" value="Sprachen /&#xa;Geschichte" vertex="1">
+          <mxGeometry height="47" width="154" x="576" y="373" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-48" parent="gYYS9PNmKFa6L0eRRsQB-1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#183247;fontStyle=0;spacing=0;" value="Quellen und Kontext&#xa;Argumentation&#xa;Wissensentwicklung" vertex="1">
+          <mxGeometry height="69" width="188" x="536" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-55" edge="1" parent="gYYS9PNmKFa6L0eRRsQB-1" source="p1-22" style="edgeStyle=none;rounded=1;html=0;strokeColor=#355BB5;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.15714285714285714;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="p1-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-56" parent="gYYS9PNmKFa6L0eRRsQB-1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=#F8FAFC;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#355BB5;fontStyle=0;spacing=0;" value="Voraussetzungen&#xa;reflektieren" vertex="1">
+          <mxGeometry height="48" width="196" x="52" y="291" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-57" edge="1" parent="gYYS9PNmKFa6L0eRRsQB-1" source="p1-22" style="edgeStyle=none;rounded=1;html=0;strokeColor=#355BB5;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="p1-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-58" parent="gYYS9PNmKFa6L0eRRsQB-1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=#F8FAFC;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#355BB5;fontStyle=0;spacing=0;" value="quantitativ&#xa;prüfen" vertex="1">
+          <mxGeometry height="48" width="196" x="292" y="291" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-59" edge="1" parent="gYYS9PNmKFa6L0eRRsQB-1" source="p1-22" style="edgeStyle=none;rounded=1;html=0;strokeColor=#355BB5;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.8428571428571429;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="p1-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-60" parent="gYYS9PNmKFa6L0eRRsQB-1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=#F8FAFC;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#355BB5;fontStyle=0;spacing=0;" value="kontextuell&#xa;einordnen" vertex="1">
+          <mxGeometry height="48" width="196" x="532" y="291" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-63" parent="gYYS9PNmKFa6L0eRRsQB-1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#DFE7FA;strokeColor=#DFE7FA;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="44" width="700" x="40" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-64" parent="gYYS9PNmKFa6L0eRRsQB-1" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#355BB5;fontStyle=1;spacing=0;" value="Gemeinsames Ergebnis: reflektierter Umgang mit Evidenz" vertex="1">
+          <mxGeometry height="32" width="668" x="56" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-68" edge="1" parent="gYYS9PNmKFa6L0eRRsQB-1" source="p1-37" style="edgeStyle=none;rounded=1;html=0;strokeColor=#355BB5;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.15714285714285714;entryY=0;entryDx=0;entryDy=0;" target="p1-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-69" edge="1" parent="gYYS9PNmKFa6L0eRRsQB-1" source="p1-41" style="edgeStyle=none;rounded=1;html=0;strokeColor=#355BB5;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="p1-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-70" edge="1" parent="gYYS9PNmKFa6L0eRRsQB-1" source="p1-45" style="edgeStyle=none;rounded=1;html=0;strokeColor=#355BB5;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.8428571428571429;entryY=0;entryDx=0;entryDy=0;" target="p1-63">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gYYS9PNmKFa6L0eRRsQB-2" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="605" width="780" x="320" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-7" parent="gYYS9PNmKFa6L0eRRsQB-2" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EEF8F5;strokeColor=#EEF8F5;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="605" width="780" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-8" parent="gYYS9PNmKFa6L0eRRsQB-2" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23137F7B%22%20color%3D%22%23137F7B%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219%22%2F%3E%3Cellipse%20cx%3D%2224%22%20cy%3D%2224%22%20rx%3D%228%22%20ry%3D%2219%22%2F%3E%3Cpath%20d%3D%22M5%2024h38M8%2014h32M8%2034h32%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="48" width="48" x="28" y="23" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-9" parent="gYYS9PNmKFa6L0eRRsQB-2" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=26;fontColor=#137F7B;fontStyle=1;spacing=0;" value="01" vertex="1">
+          <mxGeometry height="40" width="66" x="684" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-10" parent="gYYS9PNmKFa6L0eRRsQB-2" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=25;fontColor=#137F7B;fontStyle=1;spacing=0;" value="Planetare Belastungsgrenzen verstehen" vertex="1">
+          <mxGeometry height="46" width="625" x="92" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-11" parent="gYYS9PNmKFa6L0eRRsQB-2" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#183247;fontStyle=0;spacing=0;" value="Welche Prozesse bestimmen den ökologischen&#xa;Handlungsspielraum menschlicher Entwicklung?" vertex="1">
+          <mxGeometry height="62" width="716" x="32" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-19" parent="gYYS9PNmKFa6L0eRRsQB-2" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#B7DCD5;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="100" width="700" x="40" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-20" parent="gYYS9PNmKFa6L0eRRsQB-2" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontColor=#137F7B;fontStyle=1;spacing=0;" value="PHYSIK ALS AUSGANGSPUNKT" vertex="1">
+          <mxGeometry height="25" width="660" x="60" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-21" parent="gYYS9PNmKFa6L0eRRsQB-2" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=21;fontColor=#183247;fontStyle=0;spacing=0;" value="Strahlungsbilanz · Energieflüsse · Wärme&#xa;Mechanismen erklären und Grössenordnungen abschätzen" vertex="1">
+          <mxGeometry height="52" width="660" x="60" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-25" parent="gYYS9PNmKFa6L0eRRsQB-2" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#B7DCD5;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="155" width="220" x="40" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-26" parent="gYYS9PNmKFa6L0eRRsQB-2" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23137F7B%22%20color%3D%22%23137F7B%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m5%2010%2012-5%2014%206%2012-5v32l-12%205-14-6-12%205zM17%205v32M31%2011v32%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="31" width="31" x="55" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-27" parent="gYYS9PNmKFa6L0eRRsQB-2" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#137F7B;fontStyle=1;spacing=0;" value="Geographie" vertex="1">
+          <mxGeometry height="47" width="154" x="96" y="373" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-28" parent="gYYS9PNmKFa6L0eRRsQB-2" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#183247;fontStyle=0;spacing=0;" value="Räume und Skalen&#xa;Klima und Nutzung&#xa;Mensch–Umwelt" vertex="1">
+          <mxGeometry height="69" width="188" x="56" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-29" parent="gYYS9PNmKFa6L0eRRsQB-2" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#B7DCD5;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="155" width="220" x="280" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-30" parent="gYYS9PNmKFa6L0eRRsQB-2" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23137F7B%22%20color%3D%22%23137F7B%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%205h12M21%205v14L9%2038q-2%205%204%205h22q6%200%204-5L27%2019V5M15%2029h18%22%2F%3E%3Ccircle%20cx%3D%2221%22%20cy%3D%2235%22%20r%3D%221%22%2F%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2239%22%20r%3D%221%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="31" width="31" x="295" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-31" parent="gYYS9PNmKFa6L0eRRsQB-2" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#137F7B;fontStyle=1;spacing=0;" value="Chemie" vertex="1">
+          <mxGeometry height="47" width="154" x="336" y="373" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-32" parent="gYYS9PNmKFa6L0eRRsQB-2" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#183247;fontStyle=0;spacing=0;" value="Stoffkreisläufe&#xa;Reaktionen&#xa;Zusammensetzung" vertex="1">
+          <mxGeometry height="69" width="188" x="296" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-33" parent="gYYS9PNmKFa6L0eRRsQB-2" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#B7DCD5;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="155" width="220" x="520" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-34" parent="gYYS9PNmKFa6L0eRRsQB-2" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23137F7B%22%20color%3D%22%23137F7B%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9%2038C-1%2015%2019%203%2042%205c2%2024-10%2041-29%2033M8%2042%2032%2017M18%2031v-9M25%2024h10%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="31" width="31" x="535" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-35" parent="gYYS9PNmKFa6L0eRRsQB-2" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#137F7B;fontStyle=1;spacing=0;" value="Biologie" vertex="1">
+          <mxGeometry height="47" width="154" x="576" y="373" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-36" parent="gYYS9PNmKFa6L0eRRsQB-2" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#183247;fontStyle=0;spacing=0;" value="Ökosysteme&#xa;Biodiversität&#xa;Rückkopplungen" vertex="1">
+          <mxGeometry height="69" width="188" x="536" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-49" edge="1" parent="gYYS9PNmKFa6L0eRRsQB-2" source="p1-19" style="edgeStyle=none;rounded=1;html=0;strokeColor=#137F7B;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.15714285714285714;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="p1-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-50" parent="gYYS9PNmKFa6L0eRRsQB-2" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=#F8FAFC;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#137F7B;fontStyle=0;spacing=0;" value="räumlich&#xa;verknüpfen" vertex="1">
+          <mxGeometry height="48" width="196" x="52" y="291" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-51" edge="1" parent="gYYS9PNmKFa6L0eRRsQB-2" source="p1-19" style="edgeStyle=none;rounded=1;html=0;strokeColor=#137F7B;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="p1-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-52" parent="gYYS9PNmKFa6L0eRRsQB-2" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=#F8FAFC;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#137F7B;fontStyle=0;spacing=0;" value="stofflich&#xa;ergänzen" vertex="1">
+          <mxGeometry height="48" width="196" x="292" y="291" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-53" edge="1" parent="gYYS9PNmKFa6L0eRRsQB-2" source="p1-19" style="edgeStyle=none;rounded=1;html=0;strokeColor=#137F7B;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.8428571428571429;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="p1-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-54" parent="gYYS9PNmKFa6L0eRRsQB-2" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=#F8FAFC;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#137F7B;fontStyle=0;spacing=0;" value="ökologisch&#xa;vernetzen" vertex="1">
+          <mxGeometry height="48" width="196" x="532" y="291" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-61" parent="gYYS9PNmKFa6L0eRRsQB-2" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#D8EFE8;strokeColor=#D8EFE8;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="44" width="700" x="40" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-62" parent="gYYS9PNmKFa6L0eRRsQB-2" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#137F7B;fontStyle=1;spacing=0;" value="Gemeinsames Ergebnis: vernetztes Systemverständnis" vertex="1">
+          <mxGeometry height="32" width="668" x="56" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-65" edge="1" parent="gYYS9PNmKFa6L0eRRsQB-2" source="p1-25" style="edgeStyle=none;rounded=1;html=0;strokeColor=#137F7B;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.15714285714285714;entryY=0;entryDx=0;entryDy=0;" target="p1-61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-66" edge="1" parent="gYYS9PNmKFa6L0eRRsQB-2" source="p1-29" style="edgeStyle=none;rounded=1;html=0;strokeColor=#137F7B;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="p1-61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1-67" edge="1" parent="gYYS9PNmKFa6L0eRRsQB-2" source="p1-33" style="edgeStyle=none;rounded=1;html=0;strokeColor=#137F7B;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.8428571428571429;entryY=0;entryDx=0;entryDy=0;" target="p1-61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gYYS9PNmKFa6L0eRRsQB-4" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="65" width="1000" x="840" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-4" parent="gYYS9PNmKFa6L0eRRsQB-4" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#E8EEF8;strokeColor=#CDD9EC;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="65" width="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-5" parent="gYYS9PNmKFa6L0eRRsQB-4" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23355BB5%22%20color%3D%22%23355BB5%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2224%22%20cy%3D%2224%22%20rx%3D%2220%22%20ry%3D%227%22%2F%3E%3Cellipse%20cx%3D%2224%22%20cy%3D%2224%22%20rx%3D%2220%22%20ry%3D%227%22%20transform%3D%22rotate%2860%2024%2024%29%22%2F%3E%3Cellipse%20cx%3D%2224%22%20cy%3D%2224%22%20rx%3D%2220%22%20ry%3D%227%22%20transform%3D%22rotate%28120%2024%2024%29%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%222.5%22%20fill%3D%22currentColor%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="42" width="42" x="22" y="11" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-6" parent="gYYS9PNmKFa6L0eRRsQB-4" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#183247;fontStyle=1;spacing=0;" value="Physik: Prozesse erklären · Grössenordnungen prüfen · Modelle reflektieren" vertex="1">
+          <mxGeometry height="44" width="900" x="80" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="gYYS9PNmKFa6L0eRRsQB-5" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="118" width="370" x="320" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-81" parent="gYYS9PNmKFa6L0eRRsQB-5" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FCF3E4;strokeColor=#E9D8B6;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="118" width="370" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-82" parent="gYYS9PNmKFa6L0eRRsQB-5" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23A1681A%22%20color%3D%22%23A1681A%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M24%206v36M14%2042h20M7%2014h34M12%2014%205%2029h14zM36%2014l-7%2015h14z%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2210%22%20r%3D%223%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="36" width="36" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-83" parent="gYYS9PNmKFa6L0eRRsQB-5" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=21;fontColor=#A1681A;fontStyle=1;spacing=0;" value="Werte und Gerechtigkeit" vertex="1">
+          <mxGeometry height="34" width="280" x="72" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-84" parent="gYYS9PNmKFa6L0eRRsQB-5" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#183247;fontStyle=0;spacing=0;" value="Philosophie / politische Bildung&#xa;Ziele und Gewichtungen offenlegen" vertex="1">
+          <mxGeometry height="46" width="330" x="20" y="61" as="geometry" />
+        </mxCell>
+        <mxCell id="gYYS9PNmKFa6L0eRRsQB-6" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="118" width="370" x="1990" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-85" parent="gYYS9PNmKFa6L0eRRsQB-6" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FCF3E4;strokeColor=#E9D8B6;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="118" width="370" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-86" parent="gYYS9PNmKFa6L0eRRsQB-6" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23A1681A%22%20color%3D%22%23A1681A%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%229%22%20cy%3D%2210%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%2239%22%20cy%3D%2238%22%20r%3D%224%22%2F%3E%3Cpath%20d%3D%22M13%2010h20q10%200%2010%209t-10%209H15q-10%200-10%2010h30%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="36" width="36" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-87" parent="gYYS9PNmKFa6L0eRRsQB-6" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=21;fontColor=#A1681A;fontStyle=1;spacing=0;" value="Handlungsmöglichkeiten" vertex="1">
+          <mxGeometry height="34" width="280" x="72" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-88" parent="gYYS9PNmKFa6L0eRRsQB-6" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#183247;fontStyle=0;spacing=0;" value="Wirtschaft und Recht / Geographie&#xa;Kosten, Regeln und Interessen klären" vertex="1">
+          <mxGeometry height="46" width="330" x="20" y="61" as="geometry" />
+        </mxCell>
+        <mxCell id="gYYS9PNmKFa6L0eRRsQB-7" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="118" width="680" x="980" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-73" parent="gYYS9PNmKFa6L0eRRsQB-7" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#183247;strokeColor=#183247;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="118" width="680" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-74" parent="gYYS9PNmKFa6L0eRRsQB-7" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20color%3D%22%23FFFFFF%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2212%22%20r%3D%226%22%2F%3E%3Ccircle%20cx%3D%229%22%20cy%3D%2218%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%2239%22%20cy%3D%2218%22%20r%3D%224%22%2F%3E%3Cpath%20d%3D%22M13%2042V31q0-9%2011-9t11%209v11M3%2039v-9q0-7%207-7M45%2039v-9q0-7-7-7%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="44" width="44" x="24" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-75" parent="gYYS9PNmKFa6L0eRRsQB-7" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=27;fontColor=#FFFFFF;fontStyle=1;spacing=0;" value="Begründet urteilen und mitgestalten" vertex="1">
+          <mxGeometry height="39" width="570" x="86" y="17" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-76" parent="gYYS9PNmKFa6L0eRRsQB-7" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=19;fontColor=#FFFFFF;fontStyle=0;spacing=0;" value="Optionen abwägen · begründet Stellung beziehen&#xa;an nachhaltiger Entwicklung mitwirken" vertex="1">
+          <mxGeometry height="46" width="570" x="86" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="gYYS9PNmKFa6L0eRRsQB-8" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="102" width="2040" x="320" y="1245" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-93" parent="gYYS9PNmKFa6L0eRRsQB-8" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#F7EEF1;strokeColor=#E9D8DF;strokeWidth=1.5;" value="" vertex="1">
+          <mxGeometry height="102" width="2040" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-94" parent="gYYS9PNmKFa6L0eRRsQB-8" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%239C5263%22%20color%3D%22%239C5263%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M7%207h34v26H21L10%2043V33H7zM14%2015h20M14%2023h14%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="42" width="42" x="20" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-95" parent="gYYS9PNmKFa6L0eRRsQB-8" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#9C5263;fontStyle=1;spacing=0;" value="Meine didaktische Leitfrage" vertex="1">
+          <mxGeometry height="30" width="1555" x="83" y="13" as="geometry" />
+        </mxCell>
+        <mxCell id="p1-96" parent="gYYS9PNmKFa6L0eRRsQB-8" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=20;fontColor=#183247;fontStyle=0;spacing=0;" value="Wie lernen Jugendliche, belastbare Befunde, Unsicherheiten und Werturteile zu unterscheiden – und unterschiedliche Fachperspektiven zu einem begründeten Urteil zusammenzuführen?" vertex="1">
+          <mxGeometry height="52" width="1817" x="83" y="47" as="geometry" />
+        </mxCell>
+        <mxCell id="gYYS9PNmKFa6L0eRRsQB-12" edge="1" parent="1" source="p1-12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#355BB5;strokeWidth=2;endArrow=none;endFill=0;endSize=7;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="p1-72" value="">
+          <mxGeometry relative="1" x="-0.1396" as="geometry">
+            <mxPoint x="1230" y="1028" as="sourcePoint" />
+            <mxPoint x="990" y="970" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gYYS9PNmKFa6L0eRRsQB-14" edge="1" parent="1" source="p1-80" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#355BB5;strokeWidth=2;endArrow=classic;endFill=1;endSize=7;dashed=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="p1-73">
+          <mxGeometry relative="1" x="-0.1956" as="geometry">
+            <mxPoint x="2415" y="1210" as="sourcePoint" />
+            <mxPoint x="2160" y="1395" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gYYS9PNmKFa6L0eRRsQB-15" edge="1" parent="1" source="p1-78" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=0;strokeColor=#137F7B;strokeWidth=2;endArrow=classic;endFill=1;endSize=7;dashed=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="p1-73">
+          <mxGeometry relative="1" x="0.1498" as="geometry">
+            <mxPoint x="1050" y="1020" as="sourcePoint" />
+            <mxPoint x="978" y="1305" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="02 Beispiel, Reflexion und Erzählweg" id="page-2">
+    <mxGraphModel dx="1800" dy="1400" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1570" math="0" shadow="0" background="#F8FAFC">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p2-1" value="BNE × PHYSIK  /  EIN BEISPIEL FÜR DIE VERBINDUNG" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#536778;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="32" width="1640" height="25" />
+        </mxCell>
+        <mxCell id="p2-2" value="Von zwei Perspektiven zu einer Entscheidung" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=44;fontColor=#183247;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="72" width="1680" height="65" />
+        </mxCell>
+        <mxCell id="p2-3" value="Beispielhafte Lernaufgabe · offene Ergebnisse · begründete Auswahl von Fachperspektiven" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=23;fontColor=#536778;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="145" width="1670" height="36" />
+        </mxCell>
+        <mxCell id="p2-4" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#183247;strokeColor=#183247;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="210" width="1680" height="90" />
+        </mxCell>
+        <mxCell id="p2-5" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23FFFFFF%22%20color%3D%22%23FFFFFF%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%229%22%2F%3E%3Cpath%20d%3D%22M24%203v6M24%2039v6M3%2024h6M39%2024h6M9%209l4%204M35%2035l4%204M9%2039l4-4M35%2013l4-4%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="84" y="232" width="46" height="46" />
+        </mxCell>
+        <mxCell id="p2-6" value="Wie soll unsere Schule Energie nutzen und bereitstellen?" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=31;fontColor=#FFFFFF;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="155" y="230" width="1555" height="50" />
+        </mxCell>
+        <mxCell id="p2-7" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EEF8F5;strokeColor=#D3E9E2;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="360" width="780" height="330" />
+        </mxCell>
+        <mxCell id="p2-8" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23137F7B%22%20color%3D%22%23137F7B%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2219%22%2F%3E%3Cellipse%20cx%3D%2224%22%20cy%3D%2224%22%20rx%3D%228%22%20ry%3D%2219%22%2F%3E%3Cpath%20d%3D%22M5%2024h38M8%2014h32M8%2034h32%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="85" y="386" width="42" height="42" />
+        </mxCell>
+        <mxCell id="p2-9" value="1  Das System verstehen" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=29;fontColor=#137F7B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="145" y="383" width="665" height="42" />
+        </mxCell>
+        <mxCell id="p2-10" value="Physik: Energiebedarf, PV-Ertrag, Speicher und Verluste.&#xa;Geographie: Standort, Jahreszeiten und Rohstoffketten.&#xa;Chemie / Biologie: Materialien, Kreisläufe und Umweltfolgen." style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#183247;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="90" y="448" width="715" height="90" />
+        </mxCell>
+        <mxCell id="p2-11" value="Lernhandlung" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#137F7B;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="90" y="558" width="700" height="26" />
+        </mxCell>
+        <mxCell id="p2-12" value="Ein gemeinsames Energie- und Ressourcenmodell entwickeln;&#xa;Systemgrenzen und Wechselwirkungen sichtbar machen." style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=21;fontColor=#183247;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="90" y="591" width="715" height="62" />
+        </mxCell>
+        <mxCell id="p2-13" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EEF2FC;strokeColor=#D5DEF2;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="960" y="360" width="780" height="330" />
+        </mxCell>
+        <mxCell id="p2-14" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23355BB5%22%20color%3D%22%23355BB5%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2221%22%20cy%3D%2221%22%20r%3D%2214%22%2F%3E%3Cpath%20d%3D%22m31%2031%2012%2012M13%2022l5%205%2011-12%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="985" y="386" width="42" height="42" />
+        </mxCell>
+        <mxCell id="p2-15" value="2  Die Aussagen prüfen" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=29;fontColor=#355BB5;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1045" y="383" width="665" height="42" />
+        </mxCell>
+        <mxCell id="p2-16" value="Welche Daten liegen vor – und wer hat sie erhoben?&#xa;Welche Annahmen tragen Ertrags- oder Lebenszyklusmodelle?&#xa;Wie verändern Unsicherheiten die Schlussfolgerung?" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#183247;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="990" y="448" width="715" height="90" />
+        </mxCell>
+        <mxCell id="p2-17" value="Lernhandlung" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#355BB5;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="990" y="558" width="700" height="26" />
+        </mxCell>
+        <mxCell id="p2-18" value="Mit Mathematik, Informatik, Philosophie und Sprachen&#xa;Befunde vergleichen und die Begründungsqualität beurteilen." style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=21;fontColor=#183247;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="990" y="591" width="715" height="62" />
+        </mxCell>
+        <mxCell id="e2-19" edge="1" parent="1" source="p2-4" target="p2-7" style="edgeStyle=none;rounded=1;html=0;strokeColor=#137F7B;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2-20" edge="1" parent="1" source="p2-4" target="p2-13" style="edgeStyle=none;rounded=1;html=0;strokeColor=#355BB5;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="p2-21" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FCF3E4;strokeColor=#E9D8B6;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="360" y="770" width="1080" height="90" />
+        </mxCell>
+        <mxCell id="p2-22" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23A1681A%22%20color%3D%22%23A1681A%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M24%206v36M14%2042h20M7%2014h34M12%2014%205%2029h14zM36%2014l-7%2015h14z%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2210%22%20r%3D%223%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="385" y="793" width="42" height="42" />
+        </mxCell>
+        <mxCell id="p2-23" value="Welche Optionen sind unter offengelegten Kriterien sinnvoll?" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=26;fontColor=#A1681A;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="448" y="780" width="955" height="40" />
+        </mxCell>
+        <mxCell id="p2-24" value="PV · PV mit Speicher · geringerer Energiebedarf · Kombinationen" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=21;fontColor=#183247;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="448" y="822" width="955" height="30" />
+        </mxCell>
+        <mxCell id="e2-25" edge="1" parent="1" source="p2-7" target="p2-21" style="edgeStyle=none;rounded=1;html=0;strokeColor=#137F7B;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.2;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="450" y="728" />
+              <mxPoint x="576" y="728" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2-26" edge="1" parent="1" source="p2-13" target="p2-21" style="edgeStyle=none;rounded=1;html=0;strokeColor=#355BB5;strokeWidth=2;endArrow=block;endFill=1;endSize=7;dashed=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.8;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1350" y="728" />
+              <mxPoint x="1224" y="728" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p2-27" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#D7E1EA;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="920" width="810" height="196" />
+        </mxCell>
+        <mxCell id="p2-28" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23A1681A%22%20color%3D%22%23A1681A%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2212%22%20r%3D%226%22%2F%3E%3Ccircle%20cx%3D%229%22%20cy%3D%2218%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%2239%22%20cy%3D%2218%22%20r%3D%224%22%2F%3E%3Cpath%20d%3D%22M13%2042V31q0-9%2011-9t11%209v11M3%2039v-9q0-7%207-7M45%2039v-9q0-7-7-7%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="85" y="943" width="40" height="40" />
+        </mxCell>
+        <mxCell id="p2-29" value="Urteilen und mitgestalten" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=26;fontColor=#183247;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="145" y="941" width="690" height="38" />
+        </mxCell>
+        <mxCell id="p2-30" value="Klimawirkung, Ressourcen, Kosten und Verteilung abwägen.&#xa;Mit Wirtschaft und Recht sowie Ethik Kriterien begründen.&#xa;Eine Empfehlung entwickeln und Rückmeldungen einholen." style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#183247;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="90" y="1000" width="745" height="88" />
+        </mxCell>
+        <mxCell id="p2-31" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#D7E1EA;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="910" y="920" width="830" height="196" />
+        </mxCell>
+        <mxCell id="p2-32" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%239C5263%22%20color%3D%22%239C5263%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M17%2033C4%2022%2011%206%2024%206s20%2016%207%2027v5H17zM18%2043h12M24%2033V22M18%2020l6%205%206-5%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="935" y="943" width="40" height="40" />
+        </mxCell>
+        <mxCell id="p2-33" value="Didaktische Spannungsfelder" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=26;fontColor=#183247;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="995" y="941" width="715" height="38" />
+        </mxCell>
+        <mxCell id="p2-34" value="Komplexität reduzieren, ohne Zusammenhänge zu verfälschen.&#xa;Unsicherheit benennen und Evidenz angemessen gewichten.&#xa;Werturteile offenlegen und eigenständiges Urteilen fördern." style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=22;fontColor=#183247;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="940" y="1000" width="765" height="88" />
+        </mxCell>
+        <mxCell id="p2-35" value="Das Schulprojekt illustriert einen Ausschnitt: Seine Wirkung muss im grösseren Energie- und Erdsystem eingeordnet werden." style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#536778;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="1135" width="1680" height="30" />
+        </mxCell>
+        <mxCell id="p2-36" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#E8EEF8;strokeColor=#D3DDEB;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="1200" width="1680" height="210" />
+        </mxCell>
+        <mxCell id="p2-37" value="" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%20width%3D%2248%22%20height%3D%2248%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23355BB5%22%20color%3D%22%23355BB5%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M7%207h34v26H21L10%2043V33H7zM14%2015h20M14%2023h14%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="85" y="1225" width="40" height="40" />
+        </mxCell>
+        <mxCell id="p2-38" value="Erzählweg für die Kurzvorstellung" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=26;fontColor=#355BB5;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="145" y="1218" width="1555" height="40" />
+        </mxCell>
+        <mxCell id="p2-39" value="«Für BNE sehe ich zwei zentrale Beiträge der Physik: planetare Belastungsgrenzen verstehen und wissenschaftliche&#xa;Befunde einordnen. Dafür braucht es den Austausch mit anderen Fächern: Geographie, Chemie und Biologie verbinden&#xa;physikalische Prozesse zum Erdsystem. Philosophie, Mathematik, Informatik und Sprachen helfen, Aussagen und ihre&#xa;Grenzen zu prüfen. Bei Entscheidungen kommen Werte, Interessen und Handlungsmöglichkeiten hinzu. Mein Ziel ist,&#xa;dass Lernende diese Perspektiven verbinden, begründet urteilen und nachhaltige Entwicklung mitgestalten können.»" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=21;fontColor=#183247;fontStyle=0;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="90" y="1268" width="1610" height="134" />
+        </mxCell>
+        <mxCell id="p2-40" value="QUELLEN UND EINORDNUNG" style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontColor=#536778;fontStyle=1;spacing=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="1440" width="1680" height="26" />
+        </mxCell>
+        <UserObject id="p2-41" label="EDK (2024): Rahmenlehrplan gymnasiale Maturitätsschulen, Kap. 2.6–2.7 und Fach Physik." link="https://chatgpt.com/library?file_id=libfile_632158b8a168819197046a6ff4b9100d&amp;account_id=personal">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#536778;fontStyle=0;spacing=0;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="60" y="1475" width="1680" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="p2-42" label="PHBern, BNE-Kurs HS 2026: Einführung; Herausforderungen – Komplexität und Kontroversität; Auftrag Concept Map." link="https://chatgpt.com/library?file_id=libfile_12661d4ebc2c8191b01b95e689b000d8&amp;account_id=personal">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#536778;fontStyle=0;spacing=0;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="60" y="1501" width="1680" height="25" />
+          </mxCell>
+        </UserObject>
+        <UserObject id="p2-43" label="Ausgangspunkt: deine BNE-Map. Struktur, Fachverbindungen und Lernaufgabe sind Vorschläge zur persönlichen Weiterbearbeitung." link="https://github.com/georgkropat/phbern/blob/main/einfuehrung_bne/bne_mind_map.drawio">
+          <mxCell style="text;html=0;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#536778;fontStyle=0;spacing=0;" vertex="1" parent="1">
+            <mxGeometry as="geometry" x="60" y="1527" width="1680" height="25" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
