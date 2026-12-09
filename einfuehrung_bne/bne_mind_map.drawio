@@ -290,16 +290,40 @@
           <mxGeometry height="60" width="120" x="30" y="115" as="geometry" />
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-97" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;rounded=1;sketch=1;curveFitting=1;jiggle=2;roundedPerimeter=1;shape=swimlane;fontStyle=1;startSize=23;swimlaneCorners=1;" value="Geographie" vertex="1">
-          <mxGeometry height="120" width="210" x="920" y="2320" as="geometry" />
+          <mxGeometry height="310" width="340" x="730" y="2307.5" as="geometry" />
         </mxCell>
-        <mxCell id="ZLE6M0wsd0acqo4ZYfSz-105" parent="ZLE6M0wsd0acqo4ZYfSz-97" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Energieversorgung" vertex="1">
+        <mxCell id="ZLE6M0wsd0acqo4ZYfSz-105" parent="ZLE6M0wsd0acqo4ZYfSz-97" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Geographische Perspektive" vertex="1">
           <mxGeometry height="30" width="135" x="10" y="50" as="geometry" />
         </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-45" parent="ZLE6M0wsd0acqo4ZYfSz-97" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Nachhaltige Entwicklung" vertex="1">
+          <mxGeometry height="30" width="135" x="170" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-46" parent="ZLE6M0wsd0acqo4ZYfSz-97" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Meteorologie und Klimatologie" vertex="1">
+          <mxGeometry height="30" width="135" x="10" y="102.5" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-47" parent="ZLE6M0wsd0acqo4ZYfSz-97" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Siedlungsräume im Wandel" vertex="1">
+          <mxGeometry height="30" width="135" x="20" y="172.5" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-48" parent="ZLE6M0wsd0acqo4ZYfSz-97" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Disparitäten und Entwicklung" vertex="1">
+          <mxGeometry height="30" width="135" x="50" y="242.5" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-49" parent="ZLE6M0wsd0acqo4ZYfSz-97" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Geopolitische Spannungsräume" vertex="1">
+          <mxGeometry height="30" width="135" x="155" y="112.5" as="geometry" />
+        </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-103" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;rounded=1;sketch=1;curveFitting=1;jiggle=2;roundedPerimeter=1;shape=swimlane;fontStyle=1;startSize=23;swimlaneCorners=1;" value="Biologie" vertex="1">
-          <mxGeometry height="120" width="210" x="1233" y="2340" as="geometry" />
+          <mxGeometry height="185" width="345.5" x="1174.5" y="2242.5" as="geometry" />
         </mxCell>
         <mxCell id="mH2vZJjrnztBIWk9FATp-40" parent="ZLE6M0wsd0acqo4ZYfSz-103" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Naturwissenschaftliches Arbeiten in der Biologie" vertex="1">
-          <mxGeometry height="30" width="135" x="27" y="40" as="geometry" />
+          <mxGeometry height="30" width="135" x="17" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-41" parent="ZLE6M0wsd0acqo4ZYfSz-103" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#f8cecc;strokeColor=#b85450;" value="Integrierte Problemlösekompetenz" vertex="1">
+          <mxGeometry height="40" width="135" x="17" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-42" parent="ZLE6M0wsd0acqo4ZYfSz-103" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Anatomie und Physiologie" vertex="1">
+          <mxGeometry height="30" width="135" x="165.5" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="mH2vZJjrnztBIWk9FATp-44" parent="ZLE6M0wsd0acqo4ZYfSz-103" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;fontFamily=Helvetica;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Ökologie" vertex="1">
+          <mxGeometry height="30" width="135" x="175.5" y="95" as="geometry" />
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-104" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;rounded=1;sketch=1;curveFitting=1;jiggle=2;roundedPerimeter=1;shape=swimlane;fontStyle=1;startSize=23;swimlaneCorners=1;" value="Chemie" vertex="1">
           <mxGeometry height="185" width="270" x="1600" y="2197.5" as="geometry" />
