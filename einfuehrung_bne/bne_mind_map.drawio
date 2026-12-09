@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Seite-1" id="oqD6DTN_RebeJ50L_W3y">
-    <mxGraphModel dx="1739" dy="852" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1800" math="0" shadow="0">
+    <mxGraphModel dx="1653" dy="769" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1800" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -157,7 +157,7 @@
           <mxGeometry relative="1" x="0.0386" as="geometry" />
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;jiggle=2;curveFitting=1;strokeColor=#36393d;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=#cce5ff;shape=swimlane;fontStyle=1;startSize=40;swimlaneCorners=1;roundedPerimeter=1;" value="Selbstkompetenzen" vertex="1">
-          <mxGeometry height="225" width="390" x="215" y="333" as="geometry" />
+          <mxGeometry height="225" width="390" x="160" y="340" as="geometry" />
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-26" parent="ZLE6M0wsd0acqo4ZYfSz-23" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#fff2cc;strokeColor=#d6b656;roundedPerimeter=1;" value="naturwissenschaftliche Erkenntnisse im Alltag integrieren" vertex="1">
           <mxGeometry height="60" width="150" x="35" y="120" as="geometry" />
@@ -177,7 +177,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;jiggle=2;curveFitting=1;strokeColor=#36393d;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=#cce5ff;shape=swimlane;fontStyle=1;startSize=23;swimlaneCorners=1;roundedPerimeter=1;" value="Sozialompetenzen" vertex="1">
-          <mxGeometry height="195" width="355" x="215" y="610" as="geometry" />
+          <mxGeometry height="195" width="355" x="160" y="598" as="geometry" />
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-29" parent="ZLE6M0wsd0acqo4ZYfSz-27" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#fff2cc;strokeColor=#d6b656;roundedPerimeter=1;" value="Gelerntes, Erkanntes oder Bearbeitetes angemessen darlegen" vertex="1">
           <mxGeometry height="60" width="120" x="20" y="40" as="geometry" />
@@ -218,8 +218,11 @@
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-92" edge="1" parent="1" source="ZLE6M0wsd0acqo4ZYfSz-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZLE6M0wsd0acqo4ZYfSz-6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="ZLE6M0wsd0acqo4ZYfSz-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;curveFitting=1;jiggle=2;" value="Chancen die durch BNE für meinen Physikunterricht entstehen&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="1400" y="1455" as="geometry" />
+        <mxCell id="ZLE6M0wsd0acqo4ZYfSz-111" edge="1" parent="1" source="ZLE6M0wsd0acqo4ZYfSz-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;sketch=1;hachureGap=4;jiggle=2;curveFitting=1;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Architects Daughter;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DArchitects%2BDaughter;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ZLE6M0wsd0acqo4ZYfSz-110">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZLE6M0wsd0acqo4ZYfSz-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;sketch=1;curveFitting=1;jiggle=2;" value="Chancen die durch BNE für meinen Physikunterricht entstehen" vertex="1">
+          <mxGeometry height="50" width="220" x="1400" y="1470" as="geometry" />
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-42" edge="1" parent="1" source="ZLE6M0wsd0acqo4ZYfSz-41" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;sketch=1;curveFitting=1;jiggle=2;" target="ZLE6M0wsd0acqo4ZYfSz-15">
           <mxGeometry relative="1" x="0.3176" as="geometry" />
@@ -277,6 +280,9 @@
         </mxCell>
         <mxCell id="ZLE6M0wsd0acqo4ZYfSz-108" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;rounded=1;sketch=1;curveFitting=1;jiggle=2;roundedPerimeter=1;shape=swimlane;fontStyle=1;startSize=23;swimlaneCorners=1;" value="Englisch" vertex="1">
           <mxGeometry height="120" width="210" x="270" y="1770" as="geometry" />
+        </mxCell>
+        <mxCell id="ZLE6M0wsd0acqo4ZYfSz-110" parent="1" style="rounded=1;whiteSpace=wrap;html=1;sketch=1;curveFitting=1;jiggle=2;fillColor=#d5e8d4;strokeColor=#82b366;roundedPerimeter=1;" value="Lerntransfer" vertex="1">
+          <mxGeometry height="60" width="120" x="1500" y="1255" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
